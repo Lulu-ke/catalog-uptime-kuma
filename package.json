@@ -1,0 +1,7 @@
+{
+ "name": "catalog-uptime-kuma",
+ "private": true,
+ "scripts": {
+  "start": "node app/server/server.js"
+ }
+}
